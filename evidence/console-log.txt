@@ -1,0 +1,83 @@
+Source: reporter's Chrome DevTools console, December 19, 2026.
+Selected excerpt (not the full console log). Collapsed object fields remain omitted.
+
+VM3072:5 URL CHANGED {time: '9470.70', url: 'https://www.youtube.com/shorts/0Yco8-ZNbtQ', width: 1365, height: 911, visibility: 'visible', …}
+VM3072:5 URL CHANGED {time: '12133.50', url: 'https://www.youtube.com/shorts/zIK4izT0AxA', width: 1365, height: 911, visibility: 'visible', …}
+VM3072:5 RESIZE {time: '14257.40', url: 'https://www.youtube.com/shorts/zIK4izT0AxA', width: 403, height: 387, visibility: 'visible'}
+VM3072:5 SCROLL {time: '14258.40', url: 'https://www.youtube.com/shorts/zIK4izT0AxA', width: 403, height: 387, visibility: 'visible', …}
+VM3072:5 NAVIGATION {time: '14293.40', url: 'https://www.youtube.com/shorts/zIK4izT0AxA', width: 403, height: 387, visibility: 'visible', …}
+VM3072:33 Navigation stack
+(anonymous) @ VM3072:33
+replaceState @ m=late,app:11421
+replaceState @ m=late,app:11425
+replaceState @ m=late,app:11424
+replaceState @ m=late,app:11428
+saveAndReplace @ m=late,app:11422
+replaceState @ m=late,app:24637
+onYtNavigateStart @ m=late,app:24626
+(anonymous) @ m=late,app:2846
+dispatchEvent @ m=late,app:11474
+fireEvent @ m=late,app:11474
+navigate @ m=late,app:11471
+handleNavigate @ m=late,app:24632
+onYtNavigate @ m=late,app:24632
+(anonymous) @ m=late,app:189
+(anonymous) @ m=base:1968
+resolveCommandAsync @ m=base:4323
+resolveCommand @ m=base:4321
+_.AY @ m=base:1364
+T.resolveCommand @ m=base:4311
+(anonymous) @ m=late,app:7444
+loadVideo @ m=late,app:27233
+(anonymous) @ m=late,app:27181
+requestAnimationFrame
+onShortsContainerScroll @ m=late,app:27179
+(anonymous) @ m=late,app:2846
+VM3072:5 NAVIGATION {time: '14346.20', url: 'https://www.youtube.com/shorts/zIK4izT0AxA', width: 403, height: 387, visibility: 'visible', …}
+VM3072:33 Navigation stack
+(anonymous) @ VM3072:33
+replaceState @ m=late,app:11421
+replaceState @ m=late,app:11425
+replaceState @ m=late,app:11424
+replaceState @ m=late,app:11428
+replaceUrl @ m=late,app:11429
+Lq0 @ m=late,app:11455
+ECj @ m=late,app:11457
+handleNavigateSuccess @ m=late,app:11472
+K.JSC$13137_onFulfilled @ m=base:2429
+RHN @ m=base:2440
+hHu @ m=base:2439
+g9.JSC$13142_executeCallbacks_ @ m=base:2438
+tlK @ m=base:473
+Promise.then
+zHN @ m=base:2402
+_.p8 @ m=base:2401
+WBP @ m=base:2436
+Ji @ m=base:2434
+(anonymous) @ m=base:2403
+wkv @ m=late,app:15961
+await in wkv
+K3 @ m=late,app:15953
+AGT @ m=late,app:11445
+navigate @ m=late,app:11470
+handleNavigate @ m=late,app:24632
+onYtNavigate @ m=late,app:24632
+(anonymous) @ m=late,app:189
+(anonymous) @ m=base:1968
+resolveCommandAsync @ m=base:4323
+resolveCommand @ m=base:4321
+_.AY @ m=base:1364
+T.resolveCommand @ m=base:4311
+(anonymous) @ m=late,app:7444
+loadVideo @ m=late,app:27233
+(anonymous) @ m=late,app:27181
+requestAnimationFrame
+onShortsContainerScroll @ m=late,app:27179
+(anonymous) @ m=late,app:2846
+VM3072:5 URL CHANGED {time: '14389.70', url: 'https://www.youtube.com/shorts/0Yco8-ZNbtQ', width: 403, height: 387, visibility: 'visible', …}
+VM3072:5 SCROLL {time: '14634.30', url: 'https://www.youtube.com/shorts/0Yco8-ZNbtQ', width: 403, height: 387, visibility: 'visible', …}
+VM3072:5 SCROLL {time: '14634.40', url: 'https://www.youtube.com/shorts/0Yco8-ZNbtQ', width: 403, height: 387, visibility: 'visible', …}
+VM3072:5 RESIZE {time: '15452.90', url: 'https://www.youtube.com/shorts/0Yco8-ZNbtQ', width: 708, height: 395, visibility: 'visible'}
+VM3072:5 SCROLL {time: '15453.50', url: 'https://www.youtube.com/shorts/0Yco8-ZNbtQ', width: 708, height: 395, visibility: 'visible', …}
+VM3072:5 RESIZE {time: '16467.60', url: 'https://www.youtube.com/shorts/0Yco8-ZNbtQ', width: 403, height: 395, visibility: 'visible'}
+VM3072:5 RESIZE {time: '17240.60', url: 'https://www.youtube.com/shorts/0Yco8-ZNbtQ', width: 1365, height: 911, visibility: 'visible'}
